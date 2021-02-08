@@ -1,1 +1,1 @@
-Welcome to the react-native-navigation-5e wiki!
+Welcome to the react-native-awesome-navigation wiki!
